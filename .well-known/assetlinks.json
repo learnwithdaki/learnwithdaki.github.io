@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.learnwithdaki.twa",
+      "sha256_cert_fingerprints": [
+        "B4:67:03:DE:69:E5:C9:27:06:F4:92:4C:28:29:63:01:48:40:7A:32:7A:CD:BE:F1:B2:6E:80:17:30:EE:76:9B"
+      ]
+    }
+  }
+]
